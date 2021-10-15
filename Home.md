@@ -1,1 +1,1 @@
-* [Creating new repositories](Creating-new-repositories)
+Welcome to the .github wiki!
